@@ -1,0 +1,5 @@
+﻿ImgRecognition/.venv
+ImgRecognition/data
+ImgRecognition/logs
+__pycache__
+ImgRecognition/web/node_modules

@@ -1,0 +1,24 @@
+image_size: 256
+num_images_train: 10000
+num_images_val: 1000
+num_images_test: 1000
+shapes: [square, circle, triangle, star]
+max_shapes_per_image: 3
+min_shapes_per_image: 1
+min_shape_size: 32
+max_shape_size: 96
+allow_overlap: false
+background: white
+noise:
+  gaussian_std: 0.0
+  salt_pepper_prob: 0.0
+output_dir: data/raw
+seed: 42
+
+# Balanced presence sampling per class
+balance_presence: true
+presence_prob:
+  square: 0.5
+  circle: 0.5
+  triangle: 0.5
+  star: 0.5
